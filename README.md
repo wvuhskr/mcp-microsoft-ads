@@ -1,5 +1,7 @@
 # mcp-microsoft-ads
 
+<!-- mcp-name: io.github.wvuhskr/mcp-microsoft-ads -->
+
 **Unofficial — not affiliated with, endorsed by, or supported by Microsoft.** This is
 a third-party MCP (Model Context Protocol) server for Microsoft Advertising. "MCP" is
 the open protocol that lets an AI assistant (Claude, or any other MCP client) call
