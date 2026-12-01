@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.wvuhskr/mcp-microsoft-ads",
+  "title": "Microsoft Ads (safety-first)",
+  "description": "Microsoft Advertising MCP server: read-only by default, previewed changes, spend caps, audit log.",
+  "repository": {
+    "url": "https://github.com/wvuhskr/mcp-microsoft-ads",
+    "source": "github"
+  },
+  "version": "1.2.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-microsoft-ads",
+      "version": "1.2.1",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "MS_ADS_ENABLE_WRITES",
+          "description": "Set to true to allow account changes. Unset means read-only.",
+          "isRequired": false,
+          "format": "boolean"
+        },
+        {
+          "name": "MS_ADS_MAX_DAILY_BUDGET",
+          "description": "Highest daily budget a change may set. Default 1000.",
+          "isRequired": false,
+          "format": "number"
+        },
+        {
+          "name": "MS_ADS_CREDENTIALS_PATH",
+          "description": "Path to the credentials file written by `mcp-microsoft-ads setup`.",
+          "isRequired": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}
